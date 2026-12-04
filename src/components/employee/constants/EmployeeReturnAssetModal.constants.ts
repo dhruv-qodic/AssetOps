@@ -1,0 +1,30 @@
+export const EMPLOYEE_RETURN_ASSET_MODAL_CONSTANTS = {
+  TITLE: 'Return Allocated Hardware',
+  SUBTITLE: 'Release custody of this device and return it to the company inventory pool.',
+  NOTICE_TITLE: 'Notice of Hardware Relinquishment',
+  CANCEL_BUTTON: 'Cancel',
+  CONFIRM_BUTTON: 'Confirm Return',
+  SUBMITTING_BUTTON: 'Returning Hardware...',
+  TOAST_ERROR_SESSION: 'Unable to return asset. Please ensure your session is active.',
+  TOAST_ERROR_UNEXPECTED: 'An unexpected error occurred while returning the hardware.',
+  TOAST_SUCCESS: (name: string, id: string): string =>
+    `"${name}" (${id}) has been successfully returned and is now available in the general asset pool.`,
+  ACTIVITY: {
+    TYPE: 'asset_deallocated',
+    CATEGORY: 'allocation',
+    ACTION_TYPE: 'allocation_returned',
+    ENTITY_TYPE: 'Asset',
+    ACTOR_ROLE: 'Employee',
+    DEFAULT_INITIALS: 'EP',
+    STATUS_BADGE_VARIANT: 'emerald',
+    ACTION: 'Hardware Returned by Employee',
+    TITLE: (name: string): string => `${name} Returned to Inventory Pool`,
+    DESCRIPTION: (userName: string, assetId: string): string =>
+      `Employee ${userName} initiated Return Asset. Hardware ${assetId} is now Available in the general asset pool.`,
+    BADGE: 'Returned',
+    BADGE_CLASS: 'bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300',
+    DEFAULT_STAFF: 'Staff Member',
+    DEFAULT_EMPLOYEE: 'Employee',
+    DEFAULT_EMAIL: 'employee@assetops.com',
+  },
+} as const;

@@ -1,0 +1,62 @@
+/**
+ * @description: Constants, configuration values, dropdown options, and text strings for ReportsFilterBar component
+ */
+export const REPORTS_FILTER_BAR_CONSTANTS = {
+  LABELS: {
+    REPORT_TYPE: 'Report Type',
+    TIME_RANGE: 'Time Range',
+    DEPARTMENT: 'Department',
+    GENERATE_REPORT: 'Generate Report',
+    ALL_DEPARTMENT: 'All',
+  },
+  IDS: {
+    REPORT_TYPE: 'report-type',
+    TIME_RANGE: 'time-range',
+    DEPARTMENT: 'department',
+  },
+  VALUES: {
+    ASSET_OVERVIEW: 'Asset Overview',
+    ALLOCATION_REPORT: 'Allocation Report',
+    MAINTENANCE_REPORT: 'Maintenance Report',
+    DEPARTMENT_SUMMARY: 'Department Summary',
+    LIFECYCLE_REPORT: 'Lifecycle Report',
+    LAST_30_DAYS: 'Last 30 Days',
+    LAST_7_DAYS: 'Last 7 Days',
+    LAST_90_DAYS: 'Last 90 Days',
+    YEAR_TO_DATE: 'Year to Date',
+    ALL_TIME: 'All Time',
+  },
+  REPORT_TYPE_OPTIONS: [
+    { label: 'Asset Overview', value: 'Asset Overview' },
+    { label: 'Allocation Report', value: 'Allocation Report' },
+    { label: 'Maintenance Report', value: 'Maintenance Report' },
+    { label: 'Department Summary', value: 'Department Summary' },
+    { label: 'Lifecycle Report', value: 'Lifecycle Report' },
+  ],
+  TIME_RANGE_OPTIONS: [
+    { label: 'Last 30 Days', value: 'Last 30 Days' },
+    { label: 'Last 7 Days', value: 'Last 7 Days' },
+    { label: 'Last 90 Days', value: 'Last 90 Days' },
+    { label: 'Year to Date', value: 'Year to Date' },
+    { label: 'All Time', value: 'All Time' },
+  ],
+  I18N_KEYS: {
+    REPORT_NAMESPACE: 'report',
+    EMPLOYEE_NAMESPACE: 'employee',
+    ASSET_OVERVIEW: 'types.assetOverview',
+    ALLOCATION_REPORT: 'types.allocationReport',
+    MAINTENANCE_REPORT: 'types.maintenanceReport',
+    DEPARTMENT_SUMMARY: 'types.departmentSummary',
+    LIFECYCLE_REPORT: 'types.lifecycleReport',
+    LAST_30_DAYS: 'timeRanges.last30Days',
+    LAST_7_DAYS: 'timeRanges.last7Days',
+    LAST_90_DAYS: 'timeRanges.last90Days',
+    YEAR_TO_DATE: 'timeRanges.yearToDate',
+    ALL_TIME: 'timeRanges.allTime',
+    ALL_FILTER: 'filters.all',
+    REPORT_TYPE: 'filters.reportType',
+    TIME_RANGE: 'filters.timeRange',
+    DEPARTMENT: 'filters.department',
+    GENERATE_REPORT: 'generateReport',
+  },
+} as const;

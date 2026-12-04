@@ -1,0 +1,95 @@
+/**
+ * @description: Constants, configuration values, and text strings for RegisterPage page
+ */
+import { AUTH_BRANDING, AUTH_FEATURES, AUTH_LIVE_STATUS } from '@/constant/auth.constants';
+
+export const REGISTER_PAGE_CONSTANTS = {
+  BRANDING: AUTH_BRANDING,
+  FEATURES: AUTH_FEATURES,
+  LIVE_STATUS: AUTH_LIVE_STATUS,
+
+  I18N_KEYS: {
+    AUTH: 'auth',
+    TOAST_GENERIC_ERROR: 'toast.genericError',
+    TOAST_REGISTER_SUCCESS: 'toast.registerSuccess',
+    TITLE: 'register.title',
+    SUBTITLE: 'register.subtitle',
+    NAME_LABEL: 'register.nameLabel',
+    NAME_PLACEHOLDER: 'register.namePlaceholder',
+    EMAIL_LABEL: 'register.emailLabel',
+    EMAIL_PLACEHOLDER: 'register.emailPlaceholder',
+    ROLE_LABEL: 'register.roleLabel',
+    ROLE_PLACEHOLDER: 'register.rolePlaceholder',
+    PASSWORD_LABEL: 'register.passwordLabel',
+    PASSWORD_PLACEHOLDER: 'register.passwordPlaceholder',
+    SHOW_PASSWORD_ARIA: 'register.showPasswordAria',
+    HIDE_PASSWORD_ARIA: 'register.hidePasswordAria',
+    CONFIRM_PASSWORD_LABEL: 'register.confirmPasswordLabel',
+    CONFIRM_PASSWORD_PLACEHOLDER: 'register.confirmPasswordPlaceholder',
+    SHOW_CONFIRM_ARIA: 'register.showConfirmAria',
+    HIDE_CONFIRM_ARIA: 'register.hideConfirmAria',
+    SUBMIT_BUTTON: 'register.submitButton',
+    SUBMITTING_BUTTON: 'register.submittingButton',
+    HAVE_ACCOUNT: 'register.haveAccount',
+    SIGN_IN_LINK: 'register.signInLink',
+    ROLE_ADMIN: 'roles.admin',
+    ROLE_MANAGER: 'roles.manager',
+    ROLE_VIEWER: 'roles.viewer',
+  },
+
+  FORM_FIELDS: {
+    NAME: 'name',
+    EMAIL: 'email',
+    ROLE: 'role',
+    PASSWORD: 'password',
+    CONFIRM_PASSWORD: 'confirmPassword',
+  },
+
+  FORM: {
+    TITLE: 'Create Account',
+    SUBTITLE: 'Join AssetOps and start managing assets',
+    NAME_LABEL: 'Full Name',
+    NAME_PLACEHOLDER: 'Enter your full name',
+    EMAIL_LABEL: 'Email Address',
+    EMAIL_PLACEHOLDER: 'Enter your email address',
+    PASSWORD_LABEL: 'Password',
+    PASSWORD_PLACEHOLDER: 'Enter a strong password',
+    CONFIRM_PASSWORD_LABEL: 'Confirm Password',
+    CONFIRM_PASSWORD_PLACEHOLDER: 'Re-enter your password',
+    ROLE_LABEL: 'Role',
+    ROLE_PLACEHOLDER: 'Select your role',
+    ROLE_DROPDOWN_ID: 'role-dropdown',
+    ROLE_OPTIONS_ARIA: 'Role options',
+    SUBMIT_BUTTON: 'Create Account',
+    SUBMITTING_BUTTON: 'Creating Account...',
+    HIDE_PASSWORD_ARIA: 'Hide password',
+    SHOW_PASSWORD_ARIA: 'Show password',
+    HIDE_CONFIRM_ARIA: 'Hide confirm password',
+    SHOW_CONFIRM_ARIA: 'Show confirm password',
+  },
+  NAVIGATION: {
+    LOGIN_PROMPT: 'Already have an account?',
+    LOGIN_LINK: 'Sign in',
+    LOGIN_PATH: '/login',
+  },
+  ROLES: {
+    ADMIN: 'Admin',
+    MANAGER: 'Manager',
+    VIEWER: 'Viewer',
+  },
+  ROLE_KEYS: {
+    ADMIN: 'ADMIN',
+    MANAGER: 'MANAGER',
+    VIEWER: 'VIEWER',
+  },
+  ROLE_DESCRIPTIONS: {
+    ADMIN: 'Full system access',
+    MANAGER: 'Manage assets & staff',
+    VIEWER: 'Read-only access',
+  },
+  TOAST: {
+    SUCCESS: (name: string) => `Welcome, ${name}! Your account has been created.`,
+    DUPLICATE_EMAIL: 'An account with this email already exists.',
+    GENERIC_ERROR: 'Registration failed. Please try again.',
+  },
+} as const;
